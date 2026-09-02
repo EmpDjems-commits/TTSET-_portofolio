@@ -1,335 +1,1653 @@
 <!DOCTYPE html>
+<!-- Tells the browser that this document uses HTML5. -->
+
 <html lang="en">
+<!-- Starts the HTML document. lang="en" tells the browser that the page is in English. -->
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GAKANOU DJEMENI MARC | TTSET Global Ltd Intern Portfolio</title>
-<meta name="description" content="Internship portfolio — TTSET Global Ltd, July 2026 Cohort.">
+  <!-- The head contains information about the webpage that is not normally displayed directly on the page. -->
 
-<!-- Fonts: Fraunces (display), Inter (body), JetBrains Mono (labels/utility) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <!-- Sets the character encoding to UTF-8 so that letters, symbols, and special characters display correctly. -->
 
-<link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Makes the webpage responsive by making its width match the device screen width. -->
+
+  <title>Your Full Name | TTSET Global Ltd Intern Portfolio</title>
+  <!-- Sets the title displayed in the browser tab. -->
+
+  <meta
+    name="description"
+    content="Internship portfolio — TTSET Global Ltd, July 2026 Cohort."
+  >
+  <!-- Provides a description of the webpage, which can also be used by search engines. -->
+
+
+  <!-- ==================== GOOGLE FONTS ==================== -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Establishes an early connection to Google Fonts to help the fonts load faster. -->
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Establishes a connection to the Google Fonts server that provides the actual font files. -->
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+  <!-- Imports three fonts from Google Fonts:
+       Fraunces      → mainly for large/display text
+       Inter         → mainly for normal body text
+       JetBrains Mono → mainly for terminal/code-style text. -->
+
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Connects this HTML page to the external CSS file.
+       The CSS file is located inside the css folder. -->
+
 </head>
+<!-- Ends the head section. -->
+
+
 <body>
+<!-- Starts the visible content of the webpage. -->
 
-<!-- ============ NAV ============ -->
-<header class="site-header" id="top">
-  <div class="wrap header-inner">
-    <a href="#top" class="brand">
-      <span class="brand-mark">TTSET</span>
-      <span class="brand-divider" aria-hidden="true">/</span>
-      <!-- [EDIT] Replace with your name -->
-      <span class="brand-name">GAKANOU DJEMENI MARC</span>
-    </a>
-  
-    <nav class="site-nav" id="siteNav">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#contact">Contact</a>
-    </nav>
 
-    <div class="header-actions">
-      <!-- [EDIT] Point this to your actual CV file in /assets -->
-      <a href="assets/My_cv.pdf" class="btn btn-ghost" download>Download CV</a>
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
-</header>
+  <!-- ========================================================= -->
+  <!-- ======================= NAVIGATION ====================== -->
+  <!-- ========================================================= -->
 
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow">TTSET GLOBAL LTD &middot; INTERNSHIP PROGRAM &middot; AUGUST 2026 COHORT</p>
-      <h1 class="hero-title">
-        <!-- [EDIT] Your name -->
-        GAKANOU DJEMENI MARC
-      </h1>
-      <p class="hero-role">
-        <!-- [EDIT] Your track/role -->
-        Software Engineering Intern &mdash; SOFTWARE DEVELOPEMENT
-      </p>
+  <header class="site-header" id="top">
+    <!-- Creates the header section at the top of the website.
+         class="site-header" allows CSS to style the header.
+         id="top" gives this element a unique ID so links can return to the top. -->
 
-      <div class="terminal" aria-hidden="true">
-        <div class="terminal-bar">
-          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
-          <span class="terminal-title">intern@ttset-global:~</span>
-        </div>
-        <div class="terminal-body">
-          <span class="prompt">$</span> <span id="typedLine"></span><span class="cursor">&#9608;</span>
-        </div>
+
+    <div class="wrap header-inner">
+      <!-- Creates a container for the header content.
+           "wrap" and "header-inner" are CSS classes used to control layout. -->
+
+
+      <a href="#top" class="brand">
+        <!-- Creates the website brand as a clickable link.
+             href="#top" takes the user back to the element with id="top". -->
+
+
+        <span class="brand-mark">TTSET</span>
+        <!-- Displays the TTSET brand name. -->
+
+
+        <span class="brand-divider" aria-hidden="true">/</span>
+        <!-- Displays a slash between TTSET and the person's name.
+             aria-hidden="true" tells screen readers that the slash is decorative. -->
+
+
+        <!-- [EDIT] Replace this text with the intern's actual name. -->
+        <span class="brand-name">GAKANOU DJEMENI MARC</span>
+        <!-- Displays the intern's name in the navigation bar. -->
+
+
+      </a>
+      <!-- Closes the brand link. -->
+
+
+      <nav class="site-nav" id="siteNav">
+        <!-- Creates the main navigation menu.
+             id="siteNav" allows JavaScript to control this navigation. -->
+
+
+        <a href="#about">About</a>
+        <!-- Clicking this link moves the user to the section with id="about". -->
+
+
+        <a href="#skills">Skills</a>
+        <!-- Clicking this link moves the user to the section with id="skills". -->
+
+
+        <a href="#experience">Experience</a>
+        <!-- Clicking this link moves the user to the section with id="experience". -->
+
+
+        <a href="#projects">Projects</a>
+        <!-- Clicking this link moves the user to the section with id="projects". -->
+
+
+        <a href="#certifications">Certifications</a>
+        <!-- Clicking this link moves the user to the section with id="certifications". -->
+
+
+        <a href="#contact">Contact</a>
+        <!-- Clicking this link moves the user to the section with id="contact". -->
+
+
+      </nav>
+      <!-- Ends the navigation menu. -->
+
+
+      <div class="header-actions">
+        <!-- Contains the actions/buttons on the right side of the header. -->
+
+
+        <!-- [EDIT] Replace the path below with the actual CV file. -->
+        <a
+          href="assets/My_cv.pdf"
+          class="btn btn-ghost"
+          download
+        >
+          Download CV
+        </a>
+        <!-- Creates a Download CV button.
+             href points to the CV file.
+             download tells the browser to download the file. -->
+
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Toggle navigation menu"
+        >
+          <!-- Creates the mobile navigation button.
+               nav-toggle is used by CSS.
+               navToggle is used by JavaScript.
+               aria-expanded tells accessibility tools whether the menu is open.
+               aria-controls tells accessibility tools which element this button controls.
+               aria-label describes the button for screen readers. -->
+
+
+          <span></span>
+          <!-- First line of the hamburger menu. -->
+
+
+          <span></span>
+          <!-- Second line of the hamburger menu. -->
+
+
+          <span></span>
+          <!-- Third line of the hamburger menu. -->
+
+
+        </button>
+        <!-- Closes the mobile navigation button. -->
+
+
       </div>
+      <!-- Ends the header actions container. -->
 
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="#contact" class="btn btn-outline-light">Get in Touch</a>
-      </div>
+
     </div>
+    <!-- Ends the header-inner container. -->
 
-    <div class="hero-figure">
-      <div class="avatar-ring">
-        <div class="avatar">
-          <!-- [EDIT] Replace initials, or swap this div for <img src="assets/profile.jpg" alt="Your Name"> -->
-          <div class="avatar">
-            <img src="assets/my_pic.jpg" alt="GAKANOU MARC" style="width:100%;height:100%;border-radius:50%;object-fit:cover;">
+
+  </header>
+  <!-- Ends the website header. -->
+
+
+
+  <!-- ========================================================= -->
+  <!-- ========================= HERO ========================== -->
+  <!-- ========================================================= -->
+
+  <section class="hero">
+    <!-- Creates the main hero section of the website. -->
+
+
+    <div class="wrap hero-inner">
+      <!-- Container used to control the width and layout of the hero section. -->
+
+
+      <div class="hero-copy">
+        <!-- Contains the text/content on the left side of the hero section. -->
+
+
+        <p class="eyebrow">
+          TTSET GLOBAL LTD &middot; INTERNSHIP PROGRAM &middot; AUGUST 2026 COHORT
+        </p>
+        <!-- Displays a small introductory line above the main heading.
+             &middot; creates a centered dot character. -->
+
+
+        <h1 class="hero-title">
+          <!-- Main heading of the webpage. -->
+
+          <!-- [EDIT] Replace with the intern's actual name. -->
+          GAKANOU DJEMENI MARC
+
+        </h1>
+        <!-- Ends the main heading. -->
+
+
+        <p class="hero-role">
+          <!-- Displays the intern's role or specialization. -->
+
+          <!-- [EDIT] Replace with the actual track/role. -->
+          Software Engineering Intern &amp; Digital Solutions Track
+
+        </p>
+        <!--
+          &mdash; creates a long dash: —
+          &amp; creates an ampersand: &
+        -->
+
+
+        <div class="terminal" aria-hidden="true">
+          <!-- Creates a decorative terminal-style component.
+               aria-hidden="true" tells screen readers to ignore it. -->
+
+
+          <div class="terminal-bar">
+            <!-- Creates the top bar of the fake terminal window. -->
+
+
+            <span class="dot dot-red"></span>
+            <!-- Creates the first terminal button. CSS gives it its appearance. -->
+
+
+            <span class="dot dot-yellow"></span>
+            <!-- Creates the second terminal button. -->
+
+
+            <span class="dot dot-green"></span>
+            <!-- Creates the third terminal button. -->
+
+
+            <span class="terminal-title">
+              intern@ttset-global:~
+            </span>
+            <!-- Displays the fake terminal title. -->
+
+
           </div>
-      </div>
-      <div class="badge-ribbon">
-        <span class="badge-line-1">VERIFIED INTERN</span>
-        <span class="badge-line-2">TTSET GLOBAL LTD &middot; AUGUST 2026</span>
-      </div>
-    </div>
-  </div>
-</section>
+          <!-- Ends the terminal bar. -->
 
-<!-- ============ ABOUT ============ -->
-<section class="section" id="about">
-  <div class="wrap">
-    <p class="section-eyebrow">01 &mdash; About</p>
-    <div class="about-grid">
-      <div class="about-copy">
-        <h2 class="section-title">Who I Am</h2>
-        <!-- [EDIT] 3-5 sentence bio: background, what you're studying, what you focused on during the internship -->
-        <p>
-          I am a Software Engineering student currently completing my
-          internship with TTSET Global Ltd under the August 2026 cohort studying Frontend Web development. During this program,
-           I hope to master fromtend web development. I am passionate about solving real-world problems with data and clean, reliable software.
-        </p>
-        <p>
-          Outside of my internship track, I enjoy writting codes / help my self find income and I am actively building
-          skills in JavaScript.
-        </p>
-      </div>
 
-      <dl class="quick-facts">
-        <div><dt>Institution</dt><dd><!-- [EDIT] --> INSTITUT UNIVERSITAIRE DE LA COTE</dd></div>
-        <div><dt>Program Track</dt><dd><!-- [EDIT] --> Software Engineering</dd></div>
-        <div><dt>Internship Duration</dt><dd><!-- [EDIT] --> August 2026 &ndash; September 2026</dd></div>
-        <div><dt>Location</dt><dd><!-- [EDIT] --> Douala, Cameroon</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
+          <div class="terminal-body">
+            <!-- Contains the actual terminal text. -->
 
-<!-- ============ SKILLS ============ -->
-<section class="section section-alt" id="skills">
-  <div class="wrap">
-    <p class="section-eyebrow">02 &mdash; Skills</p>
-    <h2 class="section-title">What I Work With</h2>
 
-    <!-- [EDIT] Update each group's chips to match your real skill set -->
-    <div class="skills-grid">
-      <div class="skill-group">
-        <h3>Technical</h3>
-        <ul class="chip-list">
-          <li class="chip">JavaScript</li>
-          <li class="chip">HTML &amp; CSS</li>
-        </ul>
-      </div>
-      <div class="skill-group">
-        <h3>Tools &amp; Platforms</h3>
-        <ul class="chip-list">
-          <li class="chip">VS Code</li>
-        </ul>
-      </div>
-      <div class="skill-group">
-        <h3>Professional</h3>
-        <ul class="chip-list">
-          <li class="chip">Team Collaboration</li>
-          <li class="chip">Problem Solving</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+            <span class="prompt">$</span>
+            <!-- Displays the dollar-sign command prompt. -->
 
-<!-- ============ EXPERIENCE / TIMELINE ============ -->
-<section class="section" id="experience">
-  <div class="wrap">
-    <p class="section-eyebrow">03 &mdash; Internship Journey</p>
-    <h2 class="section-title">Program Timeline</h2>
 
-    <!-- [EDIT] Adjust stages/dates to match your actual internship schedule -->
-    <ol class="timeline">
-      <li class="timeline-item">
-        <span class="timeline-date">Week 1</span>
-        <h3>Orientation &amp; Onboarding</h3>
-        <p>Introduced to TTSET Global Ltd's mission, internal tools.</p>
-      </li>
-      <li class="timeline-item">
-        <span class="timeline-date">Weeks 2&ndash;4</span>
-        <h3>Skills Training</h3>
-        <p>Guided training sessions covering [your track's core tools], with practice tasks and code/report reviews.</p>
-      </li>
-      <li class="timeline-item">
-        <span class="timeline-date">Weeks 5&ndash;9</span>
-        <h3>Assigned Project</h3>
-        <p>Worked on [name of your main internship project] from planning through to delivery, under mentor supervision.</p>
-      </li>
-      <li class="timeline-item">
-        <span class="timeline-date">Week 10</span>
-        <h3>Final Presentation &amp; Handover</h3>
-        <p>Presented project outcomes to TTSET supervisors and documented results for the cohort portfolio review.</p>
-      </li>
-    </ol>
-  </div>
-</section>
+            <span id="typedLine"></span>
+            <!-- Empty element where JavaScript can dynamically insert text. -->
 
-<!-- ============ PROJECTS ============ -->
-<section class="section section-alt" id="projects">
-  <div class="wrap">
-    <p class="section-eyebrow">04 &mdash; Projects</p>
-    <h2 class="section-title">Academic &amp; Professional Work</h2>
 
-    <div class="filter-bar" role="tablist" aria-label="Filter projects">
-      <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-      <button class="filter-btn" data-filter="academic" role="tab" aria-selected="false">Academic</button>
-      <button class="filter-btn" data-filter="professional" role="tab" aria-selected="false">Professional</button>
-    </div>
+            <span class="cursor">&#9608;</span>
+            <!-- Displays a block character that looks like a terminal cursor.
+                 &#9608; represents the block character. -->
 
-    <!-- [EDIT] Duplicate a .project-card block for each project. Set data-category to "academic" or "professional" -->
-    <div class="project-grid" id="projectGrid">
 
-      <article class="project-card" data-category="professional">
-        <p class="project-tag">Professional &middot; Internship Project</p>
-        <h3>Customer Records Management System</h3>
-        <p>A web application built during the internship to help a small business track customers, orders, and
-          basic inventory, replacing a manual paper-based process.</p>
-        <ul class="chip-list chip-list-sm">
-          <li class="chip">React.js</li>
-          <li class="chip">Node.js</li>
-          <li class="chip">PostgreSQL</li>
-        </ul>
-        <div class="project-links">
-          <a href="#" target="_blank" rel="noopener">Live Demo</a>
-          <a href="#" target="_blank" rel="noopener">GitHub Repo</a>
+          </div>
+          <!-- Ends the terminal body. -->
+
+
         </div>
-      </article>
+        <!-- Ends the terminal component. -->
 
-      <article class="project-card" data-category="academic">
-        <p class="project-tag">Academic &middot; Coursework</p>
-        <h3>Student Performance Prediction (ML)</h3>
-        <p>A final-year coursework project applying classification models to predict at-risk students from
-          historical academic records.</p>
-        <ul class="chip-list chip-list-sm">
-          <li class="chip">Python</li>
-          <li class="chip">Pandas</li>
-          <li class="chip">Scikit-learn</li>
-        </ul>
-        <div class="project-links">
-          <a href="#" target="_blank" rel="noopener">Report (PDF)</a>
-          <a href="#" target="_blank" rel="noopener">GitHub Repo</a>
-        </div>
-      </article>
 
-      <article class="project-card" data-category="professional">
-        <p class="project-tag">Professional &middot; Internship Project</p>
-        <h3>Sales Dashboard &amp; Reporting</h3>
-        <p>An interactive Power BI dashboard summarizing monthly sales trends for a TTSET partner business,
-          used to support pricing decisions.</p>
-        <ul class="chip-list chip-list-sm">
-          <li class="chip">Power BI</li>
-          <li class="chip">SQL</li>
-          <li class="chip">Excel</li>
-        </ul>
-        <div class="project-links">
-          <a href="#" target="_blank" rel="noopener">View Dashboard</a>
-        </div>
-      </article>
+        <div class="hero-actions">
+          <!-- Contains the buttons in the hero section. -->
 
-      <!-- [EDIT] Add more cards as needed, or delete this placeholder -->
-      <article class="project-card" data-category="academic">
-        <p class="project-tag">Academic &middot; Group Project</p>
-        <h3>Add Your Next Project Title</h3>
-        <p>Short description of the problem you solved, your role in the team, and the outcome.</p>
-        <ul class="chip-list chip-list-sm">
-          <li class="chip">Tech 1</li>
-          <li class="chip">Tech 2</li>
-        </ul>
-        <div class="project-links">
-          <a href="#" target="_blank" rel="noopener">Link</a>
+
+          <a href="#projects" class="btn btn-primary">
+            View Projects
+          </a>
+          <!-- Button that takes the user to the Projects section. -->
+
+
+          <a href="#contact" class="btn btn-outline-light">
+            Get in Touch
+          </a>
+          <!-- Button that takes the user to the Contact section. -->
+
+
         </div>
-      </article>
+        <!-- Ends the hero actions. -->
+
+
+      </div>
+      <!-- Ends the hero text container. -->
+
+
+      <div class="hero-figure">
+        <!-- Contains the profile/avatar design on the right side. -->
+
+
+        <div class="avatar-ring">
+          <!-- Outer ring around the avatar. CSS controls its appearance. -->
+
+
+          <div class="avatar">
+            <!-- Inner avatar container. -->
+
+
+            <!-- [EDIT] Replace these initials with the intern's initials. -->
+            <!-- You can also replace this div with an image element. -->
+
+            <img src="assets/my_pic.jpg" alt="GAKANOU MARC" style="width:100%;height:100%;border-radius:50%;object-fit:cover;">
+            <!-- Displays the initials YN. -->
+
+
+          </div>
+          <!-- Ends the avatar. -->
+
+
+        </div>
+        <!-- Ends the avatar ring. -->
+
+
+        <div class="badge-ribbon">
+          <!-- Creates the badge below/around the profile image. -->
+
+
+          <span class="badge-line-1">
+            VERIFIED INTERN
+          </span>
+          <!-- First line of the badge. -->
+
+
+          <span class="badge-line-2">
+            TTSET GLOBAL LTD &middot; AUGUST 2026
+          </span>
+          <!-- Second line of the badge. -->
+
+
+        </div>
+        <!-- Ends the badge. -->
+
+
+      </div>
+      <!-- Ends the hero figure. -->
+
 
     </div>
-    <p class="empty-state" id="emptyState" hidden>POS Management.</p>
-  </div>
-</section>
+    <!-- Ends the hero inner container. -->
 
-<!-- ============ CERTIFICATIONS ============ -->
-<section class="section" id="certifications">
-  <div class="wrap">
-    <p class="section-eyebrow">05 &mdash; Certifications &amp; Achievements</p>
-    <h2 class="section-title">Recognized Learning</h2>
 
-    <!-- [EDIT] List real certificates, courses, or awards -->
-    <ul class="cert-list">
-      <li class="cert-item">
-        <span class="cert-seal" aria-hidden="true">&#10003;</span>
-        <div>
-          <h3>TTSET Global Ltd &mdash; Internship Completion Certificate</h3>
-          <p>July 2026 Cohort &middot;SOFTWARE DEVELOPEMENT</p>
-        </div>
-      </li>
-      <li class="cert-item">
-        <span class="cert-seal" aria-hidden="true">&#10003;</span>
-        <div>
-          <h3>Certificate /SOFTWARE Engineering</h3>
-          <p>Issuing Body &middot;<July/17/2026>
-          <17></17></p>
-        </div>
-      </li>
-    </ul>
-  </div>
-</section>
+  </section>
+  <!-- Ends the hero section. -->
 
-<!-- ============ CONTACT ============ -->
-<section class="section section-dark" id="contact">
-  <div class="wrap contact-grid">
-    <div>
-      <p class="section-eyebrow section-eyebrow-light">06 &mdash; Contact</p>
-      <h2 class="section-title section-title-light">Let's Connect</h2>
-      <p class="contact-lead">
-        Open to internship follow-ups, junior roles, and collaboration opportunities.
+
+
+  <!-- ========================================================= -->
+  <!-- ========================= ABOUT ========================= -->
+  <!-- ========================================================= -->
+
+  <section class="section" id="about">
+    <!-- Creates the About section.
+         id="about" allows navigation links to jump here. -->
+
+
+    <div class="wrap">
+      <!-- Main content container. -->
+
+
+      <p class="section-eyebrow">
+        01 &mdash; About
       </p>
-      <ul class="contact-list">
-        <!-- [EDIT] Replace with your real details -->
-        <li><span>Email</span><a href="mailto:gakanou67@gmail.com">gakanou67@gmail.com</a></li>
-        <li><span>Phone</span><a href="tel:+237670931192">+237 670931192</a></li>
-        <li><span>GitHub</span><a href="https://github.com/EmpDjems-commits/TTSET-_portofolio.git" target="_blank" rel="noopener">EmpDjems-commits</a></li>
-      </ul>
+      <!-- Displays the section number and name. -->
+
+
+      <div class="about-grid">
+        <!-- Creates a grid containing the biography and quick facts. -->
+
+
+        <div class="about-copy">
+          <!-- Contains the biography text. -->
+
+
+          <h2 class="section-title">
+            Who I Am
+          </h2>
+          <!-- Section heading. -->
+
+
+          <!-- [EDIT] Replace this paragraph with the actual biography. -->
+
+          <p>
+            I am a Software Engineering
+            student currently completing my internship with TTSET Global Ltd
+            under the August 2026 cohort. During this program, I worked on
+            building a document archiving plateform. I am passionate about
+            Solving real-world problems with data, Writing codes, Watching programming tutorials.
+          </p>
+          <!-- First biography paragraph. -->
+
+
+          <p>
+            Outside of my internship track, I enjoy
+            Playing games and learning about game development and I am actively building
+            skills in JavaScript, python, PHP and SQL.
+          </p>
+          <!-- Second biography paragraph. -->
+
+
+        </div>
+        <!-- Ends the biography container. -->
+
+
+        <dl class="quick-facts">
+          <!-- Description list containing quick facts about the intern. -->
+
+
+          <div>
+            <!-- Groups the Institution label and value. -->
+
+            <dt>Institution</dt>
+            <!-- dt means "description term".
+                 Here it represents the label "Institution". -->
+
+            <dd>
+              <!-- dd means "description/details". -->
+
+              <!-- [EDIT] Replace with the actual institution. -->
+              Institute Universitaire de la CÔTE (IUC)
+
+            </dd>
+            <!-- Ends the institution value. -->
+
+          </div>
+
+
+          <div>
+            <!-- Groups the Program Track information. -->
+
+            <dt>Program Track</dt>
+            <!-- Label for the program track. -->
+
+            <dd>
+              <!-- Value of the program track. -->
+
+              <!-- [EDIT] Replace with the actual track. -->
+              Software Engineering.
+
+            </dd>
+
+          </div>
+
+
+          <div>
+            <!-- Groups the internship duration information. -->
+
+            <dt>Internship Duration</dt>
+            <!-- Label for internship duration. -->
+
+            <dd>
+              <!-- Value for internship duration. -->
+
+              <!-- [EDIT] Replace with actual dates. -->
+              August 2026 &ndash; September 2026
+
+            </dd>
+
+          </div>
+
+
+          <div>
+            <!-- Groups the location information. -->
+
+            <dt>Location</dt>
+            <!-- Label for location. -->
+
+            <dd>
+              <!-- Value for location. -->
+
+              <!-- [EDIT] Replace with actual location. -->
+              Douala, Cameroon
+
+            </dd>
+
+          </div>
+
+
+        </dl>
+        <!-- Ends the quick facts description list. -->
+
+
+      </div>
+      <!-- Ends the About grid. -->
+
+
     </div>
+    <!-- Ends the main About container. -->
 
-    <!-- Simple mailto form: works with no backend. Replace action with a form service (e.g. Formspree) if you want submissions collected. -->
-    <form class="contact-form" action="https://formsubmit.co/gakanou67@gmail.com" method="post" enctype="text/plain">
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" required>
 
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required>
+  </section>
+  <!-- Ends the About section. -->
 
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="4" required></textarea>
 
-      <button type="submit" class="btn btn-primary">Send Message</button>
-    </form>
-  </div>
-</section>
 
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p>&copy; <span id="year"></span> GAKANOU DJEMENI MARC &middot; TTSET Global Ltd Internship Portfolio, August 2026 Cohort.</p>
-  </div>
-</footer>
+  <!-- ========================================================= -->
+  <!-- ========================= SKILLS ======================== -->
+  <!-- ========================================================= -->
 
-<script src="js/script.js"></script>
+  <section class="section section-alt" id="skills">
+    <!-- Creates the Skills section.
+         section-alt probably gives this section a different background using CSS. -->
+
+
+    <div class="wrap">
+      <!-- Main container for the Skills section. -->
+
+
+      <p class="section-eyebrow">
+        02 &mdash; Skills
+      </p>
+      <!-- Displays the section number and title. -->
+
+
+      <h2 class="section-title">
+        What I Work With
+      </h2>
+      <!-- Main heading for the Skills section. -->
+
+
+      <div class="skills-grid">
+        <!-- Container for all skill categories. -->
+
+
+        <div class="skill-group">
+          <!-- First skill category. -->
+
+
+          <h3>Technical</h3>
+          <!-- Category heading. -->
+
+
+          <ul class="chip-list">
+            <!-- Unordered list containing technical skills. -->
+
+
+            <li class="chip">Python</li>
+            <!-- One skill chip. -->
+
+
+            <li class="chip">PHP</li>
+            <!-- One skill chip. -->
+
+
+            <li class="chip">SQL</li>
+            <!-- One skill chip. -->
+
+
+            <li class="chip">JavaScript</li>
+            <!-- One skill chip. -->
+
+
+            <li class="chip">HTML &amp; CSS</li>
+            <!-- One skill chip.
+                 &amp; displays the ampersand character. -->
+
+
+            <li class="chip">React.js</li>
+            <!-- One skill chip. -->
+
+
+          </ul>
+          <!-- Ends the technical skills list. -->
+
+
+        </div>
+        <!-- Ends the Technical skill group. -->
+
+
+        <div class="skill-group">
+          <!-- Second skill category. -->
+
+
+          <h3>Tools &amp; Platforms</h3>
+          <!-- Category heading. -->
+
+
+          <ul class="chip-list">
+            <!-- List of tools and platforms. -->
+
+
+            <li class="chip">Power BI</li>
+            <!-- Tool/technology. -->
+
+
+            <li class="chip">Git &amp; GitHub</li>
+            <!-- Tool/technology. -->
+
+
+            <li class="chip">VS Code</li>
+            <!-- Tool/technology. -->
+
+
+            <li class="chip">Jupyter Notebook</li>
+            <!-- Tool/technology. -->
+
+
+            <li class="chip">Vercel</li>
+            <!-- Platform. -->
+
+
+          </ul>
+          <!-- Ends the Tools & Platforms list. -->
+
+
+        </div>
+        <!-- Ends the second skill group. -->
+
+
+        <div class="skill-group">
+          <!-- Third skill category. -->
+
+
+          <h3>Professional</h3>
+          <!-- Category heading. -->
+
+
+          <ul class="chip-list">
+            <!-- List of professional skills. -->
+
+
+            <li class="chip">Report Writing</li>
+            <!-- Professional skill. -->
+
+
+            <li class="chip">Team Collaboration</li>
+            <!-- Professional skill. -->
+
+
+            <li class="chip">Problem Solving</li>
+            <!-- Professional skill. -->
+
+
+            <li class="chip">Client Communication</li>
+            <!-- Professional skill. -->
+
+
+          </ul>
+          <!-- Ends the Professional skills list. -->
+
+
+        </div>
+        <!-- Ends the third skill group. -->
+
+
+      </div>
+      <!-- Ends the skills grid. -->
+
+
+    </div>
+    <!-- Ends the Skills container. -->
+
+
+  </section>
+  <!-- Ends the Skills section. -->
+
+
+
+  <!-- ========================================================= -->
+  <!-- ======================= EXPERIENCE ====================== -->
+  <!-- ========================================================= -->
+
+  <section class="section" id="experience">
+    <!-- Creates the Experience section. -->
+
+
+    <div class="wrap">
+      <!-- Main container. -->
+
+
+      <p class="section-eyebrow">
+        03 &mdash; Internship Journey
+      </p>
+      <!-- Section label. -->
+
+
+      <h2 class="section-title">
+        Program Timeline
+      </h2>
+      <!-- Section heading. -->
+
+
+      <ol class="timeline">
+        <!-- Ordered list used because the internship stages occur in sequence. -->
+
+
+        <li class="timeline-item">
+          <!-- First stage of the internship. -->
+
+
+          <span class="timeline-date">
+            Week 1
+          </span>
+          <!-- Displays the time period. -->
+
+
+          <h3>
+            Orientation &amp; Onboarding
+          </h3>
+          <!-- Stage title. -->
+
+
+          <p>
+            Introduced to TTSET Global Ltd's mission, internal tools,
+            and the July 2026 cohort project brief.
+          </p>
+          <!-- Description of the first stage. -->
+
+
+        </li>
+        <!-- Ends the first timeline item. -->
+
+
+        <li class="timeline-item">
+          <!-- Second stage of the internship. -->
+
+
+          <span class="timeline-date">
+            Weeks 2&ndash;4
+          </span>
+          <!-- Displays the second time period. -->
+
+
+          <h3>
+            Skills Training
+          </h3>
+          <!-- Stage title. -->
+
+
+          <p>
+            Guided training sessions covering SQL, PHP, HTML &amp; CSS,
+            with practice tasks and code/report reviews.
+          </p>
+          <!-- Description of the second stage. -->
+
+
+        </li>
+        <!-- Ends the second timeline item. -->
+
+
+        <li class="timeline-item">
+          <!-- Third stage of the internship. -->
+
+
+          <span class="timeline-date">
+            Weeks 5&ndash;9
+          </span>
+          <!-- Displays the third time period. -->
+
+
+          <h3>
+            Assigned Project
+          </h3>
+          <!-- Stage title. -->
+
+
+          <p>
+            Worked on a Document Archiving Plateform
+            from planning through to delivery, under mentor supervision.
+          </p>
+          <!-- Description of the third stage. -->
+
+
+        </li>
+        <!-- Ends the third timeline item. -->
+
+
+        <li class="timeline-item">
+          <!-- Final stage of the internship. -->
+
+
+          <span class="timeline-date">
+            Week 10
+          </span>
+          <!-- Displays the final time period. -->
+
+
+          <h3>
+            Final Presentation &amp; Handover
+          </h3>
+          <!-- Final stage title. -->
+
+
+          <p>
+            Presented project outcomes to TTSET supervisors and documented
+            results for the cohort portfolio review.
+          </p>
+          <!-- Description of the final stage. -->
+
+
+        </li>
+        <!-- Ends the final timeline item. -->
+
+
+      </ol>
+      <!-- Ends the internship timeline. -->
+
+
+    </div>
+    <!-- Ends the Experience container. -->
+
+
+  </section>
+  <!-- Ends the Experience section. -->
+
+
+
+  <!-- ========================================================= -->
+  <!-- ========================= PROJECTS ====================== -->
+  <!-- ========================================================= -->
+
+  <section class="section section-alt" id="projects">
+    <!-- Creates the Projects section. -->
+
+
+    <div class="wrap">
+      <!-- Main Projects container. -->
+
+
+      <p class="section-eyebrow">
+        04 &mdash; Projects
+      </p>
+      <!-- Section label. -->
+
+
+      <h2 class="section-title">
+        Academic &amp; Professional Work
+      </h2>
+      <!-- Section heading. -->
+
+
+      <div
+        class="filter-bar"
+        role="tablist"
+        aria-label="Filter projects"
+      >
+        <!-- Contains buttons that filter projects.
+             role="tablist" provides accessibility information.
+             aria-label describes the purpose of the control. -->
+
+
+        <button
+          class="filter-btn is-active"
+          data-filter="all"
+          role="tab"
+          aria-selected="true"
+        >
+          All
+        </button>
+        <!-- Button for displaying all projects.
+             data-filter="all" gives JavaScript the filter value. -->
+
+
+        <button
+          class="filter-btn"
+          data-filter="academic"
+          role="tab"
+          aria-selected="false"
+        >
+          Academic
+        </button>
+        <!-- Button for displaying academic projects only. -->
+
+
+        <button
+          class="filter-btn"
+          data-filter="professional"
+          role="tab"
+          aria-selected="false"
+        >
+          Professional
+        </button>
+        <!-- Button for displaying professional projects only. -->
+
+
+      </div>
+      <!-- Ends the filter bar. -->
+
+
+      <div class="project-grid" id="projectGrid">
+        <!-- Container holding all project cards.
+             JavaScript can use projectGrid to manipulate the cards. -->
+
+
+        <article
+          class="project-card"
+          data-category="professional"
+        >
+          <!-- Creates the first project card.
+               article is appropriate because each project is independent content.
+               data-category tells JavaScript this is a professional project. -->
+
+
+          <p class="project-tag">
+            Professional &middot; Internship Project
+          </p>
+          <!-- Displays the project category. -->
+
+
+          <h3>
+            Customer Records Management System
+          </h3>
+          <!-- Project title. -->
+
+
+          <p>
+            A web application built during the internship to help a small
+            business track customers, orders, and basic inventory, replacing
+            a manual paper-based process.
+          </p>
+          <!-- Project description. -->
+
+
+          <ul class="chip-list chip-list-sm">
+            <!-- List of technologies used in the project. -->
+
+
+            <li class="chip">React.js</li>
+            <!-- Technology used by the project. -->
+
+
+            <li class="chip">Node.js</li>
+            <!-- Technology used by the project. -->
+
+
+            <li class="chip">PostgreSQL</li>
+            <!-- Database technology used by the project. -->
+
+
+          </ul>
+          <!-- Ends the technology list. -->
+
+
+          <div class="project-links">
+            <!-- Contains links related to the project. -->
+
+
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              Live Demo
+            </a>
+            <!-- Opens the project's live demo in a new tab.
+                 href="#" is currently a placeholder.
+                 target="_blank" opens a new tab.
+                 rel="noopener" improves security. -->
+
+
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              GitHub Repo
+            </a>
+            <!-- Link to the project's GitHub repository.
+                 Replace # with the real GitHub URL. -->
+
+
+          </div>
+          <!-- Ends the project links. -->
+
+
+        </article>
+        <!-- Ends the first project card. -->
+
+
+
+        <article
+          class="project-card"
+          data-category="academic"
+        >
+          <!-- Second project card.
+               data-category="academic" identifies it as an academic project. -->
+
+
+          <p class="project-tag">
+            Academic &middot; Coursework
+          </p>
+          <!-- Project category. -->
+
+
+          <h3>
+            Student Performance Prediction (ML)
+          </h3>
+          <!-- Project title. -->
+
+
+          <p>
+            A final-year coursework project applying classification models
+            to predict at-risk students from historical academic records.
+          </p>
+          <!-- Project description. -->
+
+
+          <ul class="chip-list chip-list-sm">
+            <!-- Technologies used in this project. -->
+
+
+            <li class="chip">Python</li>
+            <!-- Programming language. -->
+
+
+            <li class="chip">Pandas</li>
+            <!-- Python data analysis library. -->
+
+
+            <li class="chip">Scikit-learn</li>
+            <!-- Python machine learning library. -->
+
+
+          </ul>
+          <!-- Ends the technology list. -->
+
+
+          <div class="project-links">
+            <!-- Contains project links. -->
+
+
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              Report (PDF)
+            </a>
+            <!-- Link to the project report.
+                 Replace # with the actual PDF location. -->
+
+
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              GitHub Repo
+            </a>
+            <!-- Link to the GitHub repository. -->
+
+
+          </div>
+          <!-- Ends project links. -->
+
+
+        </article>
+        <!-- Ends the second project card. -->
+
+
+
+        <article
+          class="project-card"
+          data-category="professional"
+        >
+          <!-- Third project card.
+               This is a professional project. -->
+
+
+          <p class="project-tag">
+            Professional &middot; Internship Project
+          </p>
+          <!-- Project category. -->
+
+
+          <h3>
+            Sales Dashboard &amp; Reporting
+          </h3>
+          <!-- Project title. -->
+
+
+          <p>
+            An interactive Power BI dashboard summarizing monthly sales
+            trends for a TTSET partner business, used to support pricing decisions.
+          </p>
+          <!-- Project description. -->
+
+
+          <ul class="chip-list chip-list-sm">
+            <!-- Technologies used in the project. -->
+
+
+            <li class="chip">Power BI</li>
+            <!-- Data visualization tool. -->
+
+
+            <li class="chip">SQL</li>
+            <!-- Database/query language. -->
+
+
+            <li class="chip">Excel</li>
+            <!-- Spreadsheet/data analysis tool. -->
+
+
+          </ul>
+          <!-- Ends technology list. -->
+
+
+          <div class="project-links">
+            <!-- Contains the project link. -->
+
+
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              View Dashboard
+            </a>
+            <!-- Link to the Power BI dashboard.
+                 Replace # with the real dashboard URL. -->
+
+
+          </div>
+          <!-- Ends project links. -->
+
+
+        </article>
+        <!-- Ends the third project card. -->
+
+
+
+        <!-- [EDIT] Add additional project cards here when necessary. -->
+
+        <article
+          class="project-card"
+          data-category="academic"
+        >
+          <!-- Placeholder fourth project card. -->
+
+
+          <p class="project-tag">
+            Academic &middot; Group Project
+          </p>
+          <!-- Project category. -->
+
+
+          <h3>
+            Document Archiving Plateform
+          </h3>
+          <!-- Placeholder project title. -->
+
+
+          <p>
+            An online plateform where users will be 
+            able to upload files/documents to store and access them when ever 
+            needed.
+          </p>
+          <!-- Placeholder project description. -->
+
+
+          <ul class="chip-list chip-list-sm">
+            <!-- Technologies used by the project. -->
+
+
+            <li class="chip">HTML &amp; CSS</li>
+            <!-- Placeholder technology. -->
+
+
+            <li class="chip">JavaScript</li>
+            <!-- Placeholder technology. -->
+
+
+            <li class="chip">SQL</li>
+            <!-- Placeholder technology. -->
+
+
+            <li class="chip">PHP</li>
+            <!-- Placeholder technology. -->
+
+
+          </ul>
+          <!-- Ends technology list. -->
+
+
+          <div class="project-links">
+            <!-- Contains project links. -->
+
+
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              Link
+            </a>
+            <!-- Placeholder project link. -->
+
+
+          </div>
+          <!-- Ends project links. -->
+
+
+        </article>
+        <!-- Ends the fourth project card. -->
+
+
+      </div>
+      <!-- Ends the project grid. -->
+
+
+      <p
+        class="empty-state"
+        id="emptyState"
+        hidden
+      >
+        No projects in this category yet.
+      </p>
+      <!-- Message shown when there are no projects matching the selected filter.
+           hidden means it is initially invisible.
+           JavaScript can display it when necessary. -->
+
+
+    </div>
+    <!-- Ends the Projects container. -->
+
+
+  </section>
+  <!-- Ends the Projects section. -->
+
+
+
+  <!-- ========================================================= -->
+  <!-- ===================== CERTIFICATIONS ==================== -->
+  <!-- ========================================================= -->
+
+  <section class="section" id="certifications">
+    <!-- Creates the Certifications section. -->
+
+
+    <div class="wrap">
+      <!-- Main container. -->
+
+
+      <p class="section-eyebrow">
+        05 &mdash; Certifications &amp; Achievements
+      </p>
+      <!-- Section label. -->
+
+
+      <h2 class="section-title">
+        Recognized Learning
+      </h2>
+      <!-- Section heading. -->
+
+
+      <ul class="cert-list">
+        <!-- List containing certificates and achievements. -->
+
+
+        <li class="cert-item">
+          <!-- First certificate. -->
+
+
+          <span
+            class="cert-seal"
+            aria-hidden="true"
+          >
+            &#10003;
+          </span>
+          <!-- Displays a checkmark.
+               &#10003; represents the checkmark character.
+               aria-hidden means it is decorative. -->
+
+
+          <div>
+            <!-- Groups the certificate title and description. -->
+
+
+            <h3>
+              TTSET Global Ltd &mdash; Internship Completion Certificate
+            </h3>
+            <!-- Certificate title. -->
+
+
+            <p>
+              August 2026 Cohort &middot;
+            </p>
+            <!-- Certificate information. -->
+
+
+          </div>
+          <!-- Ends certificate information container. -->
+
+
+        </li>
+        <!-- Ends first certificate. -->
+
+
+        <li class="cert-item">
+          <!-- Second certificate. -->
+
+
+          <span
+            class="cert-seal"
+            aria-hidden="true"
+          >
+            &#10003;
+          </span>
+          <!-- Decorative checkmark. -->
+
+
+          <div>
+            <!-- Groups certificate information. -->
+
+
+            <h3>
+              Certificate / Course Name
+            </h3>
+            <!-- Placeholder certificate name. -->
+
+
+            <p>
+              Issuing Body &middot; Month Year
+            </p>
+            <!-- Placeholder certificate issuer and date. -->
+
+
+          </div>
+          <!-- Ends certificate information. -->
+
+
+        </li>
+        <!-- Ends second certificate. -->
+
+
+      </ul>
+      <!-- Ends the certification list. -->
+
+
+    </div>
+    <!-- Ends Certifications container. -->
+
+
+  </section>
+  <!-- Ends Certifications section. -->
+
+
+
+  <!-- ========================================================= -->
+  <!-- ========================= CONTACT ======================= -->
+  <!-- ========================================================= -->
+
+  <section class="section section-dark" id="contact">
+    <!-- Creates the Contact section.
+         section-dark is probably used by CSS to create a dark background. -->
+
+
+    <div class="wrap contact-grid">
+      <!-- Main contact container using a grid layout. -->
+
+
+      <div>
+        <!-- Contains the contact information. -->
+
+
+        <p class="section-eyebrow section-eyebrow-light">
+          06 &mdash; Contact
+        </p>
+        <!-- Section label. -->
+
+
+        <h2 class="section-title section-title-light">
+          Let's Connect
+        </h2>
+        <!-- Contact section heading. -->
+
+
+        <p class="contact-lead">
+          Open to internship follow-ups, junior roles, and collaboration opportunities.
+        </p>
+        <!-- Short introduction to the contact section. -->
+
+
+        <ul class="contact-list">
+          <!-- List of contact information. -->
+
+
+          <!-- [EDIT] Replace these details with the actual contact information. -->
+
+          <li>
+            <!-- Email contact item. -->
+
+
+            <span>Email</span>
+            <!-- Displays the word Email. -->
+
+
+            <a href="mailto:gakanou67@gmail.com">
+              gakanou67@gmail.com
+            </a>
+            <!-- Creates a clickable email link.
+                 mailto: opens the user's email application. -->
+
+
+          </li>
+          <!-- Ends email item. -->
+
+
+          <li>
+            <!-- Phone contact item. -->
+
+
+            <span>Phone</span>
+            <!-- Displays the word Phone. -->
+
+
+            <a href="tel:+237670931192">
+              +237 670 931 192
+            </a>
+            <!-- Creates a clickable phone link.
+                 tel: allows mobile devices to initiate a phone call. -->
+
+
+          </li>
+          <!-- Ends phone item. -->
+
+
+          <li>
+            <!-- LinkedIn contact item. -->
+
+
+            <span>LinkedIn</span>
+            <!-- Displays the word LinkedIn. -->
+
+
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+            >
+              linkedin.com/in/yourname
+            </a>
+            <!-- Opens the LinkedIn profile in a new tab.
+                 Replace # with the real LinkedIn URL. -->
+
+
+          </li>
+          <!-- Ends LinkedIn item. -->
+
+
+          <li>
+            <!-- GitHub contact item. -->
+
+
+            <span>GitHub</span>
+            <!-- Displays the word GitHub. -->
+
+
+            <a
+              href="https://github.com/EmpDjems-commits"
+              target="_blank"
+              rel="noopener"
+            >
+              github.com/EmpDjems-commits
+            </a>
+            <!-- Opens the GitHub profile in a new tab.
+                 Replace # with the real GitHub URL. -->
+
+
+          </li>
+          <!-- Ends GitHub item. -->
+
+
+        </ul>
+        <!-- Ends contact information list. -->
+
+
+      </div>
+      <!-- Ends contact information container. -->
+
+
+      <!-- ===================================================== -->
+      <!-- ====================== CONTACT FORM ================= -->
+      <!-- ===================================================== -->
+
+      <form
+        class="contact-form"
+        action="mailto:gakanou67@gmail.com"
+        method="post"
+        enctype="text/plain"
+      >
+        <!-- Creates the contact form.
+             action tells the browser where to send the information.
+             method="post" specifies the HTTP submission method.
+             enctype="text/plain" specifies the format of the submitted data.
+             
+             NOTE:
+             mailto forms are mainly suitable for simple demonstrations.
+             A real production website would normally use a backend or form service. -->
+
+
+        <label for="name">
+          Name
+        </label>
+        <!-- Label for the name input.
+             for="name" connects this label to id="name". -->
+
+
+        <input
+          type="text"
+          id="name"
+          name="name"
+          required
+        >
+        <!-- Creates the name input field.
+             type="text" allows normal text.
+             id identifies the field.
+             name identifies the field when the form is submitted.
+             required means the user must fill it in. -->
+
+
+        <label for="email">
+          Email
+        </label>
+        <!-- Label for the email input. -->
+
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+        >
+        <!-- Creates the email input.
+             type="email" allows the browser to perform basic email validation.
+             required makes the field mandatory. -->
+
+
+        <label for="message">
+          Message
+        </label>
+        <!-- Label for the message textarea. -->
+
+
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          required
+        ></textarea>
+        <!-- Creates a larger text field for messages.
+             rows="4" controls its initial height.
+             required makes it mandatory. -->
+
+
+        <button
+          type="submit"
+          class="btn btn-primary"
+        >
+          Send Message
+        </button>
+        <!-- Creates the form submission button.
+             type="submit" tells the browser to submit the form. -->
+
+
+      </form>
+      <!-- Ends the contact form. -->
+
+
+    </div>
+    <!-- Ends the contact grid. -->
+
+
+  </section>
+  <!-- Ends the Contact section. -->
+
+
+
+  <!-- ========================================================= -->
+  <!-- ========================== FOOTER ======================= -->
+  <!-- ========================================================= -->
+
+  <footer class="site-footer">
+    <!-- Creates the footer at the bottom of the webpage. -->
+
+
+    <div class="wrap footer-inner">
+      <!-- Container used to control the footer layout. -->
+
+
+      <p>
+        &copy;
+        <!-- Displays the copyright symbol ©. -->
+
+
+        <span id="year"></span>
+        <!-- Empty element where JavaScript will insert the current year. -->
+
+
+        GAKANOU DJEMENI MARC
+        &middot;
+        TTSET Global Ltd Internship Portfolio, August 2026 Cohort.
+      </p>
+      <!-- Copyright/footer text. -->
+
+
+    </div>
+    <!-- Ends the footer container. -->
+
+
+  </footer>
+  <!-- Ends the footer. -->
+
+
+
+  <!-- ========================================================= -->
+  <!-- ======================= JAVASCRIPT ====================== -->
+  <!-- ========================================================= -->
+
+  <script src="js/script.js"></script>
+  <!-- Loads the external JavaScript file.
+       JavaScript can control interactive features such as:
+       - mobile navigation
+       - project filtering
+       - typing animation
+       - automatic year
+       - other webpage interactions. -->
+
+
 </body>
+<!-- Ends the visible webpage content. -->
+
+
 </html>
+<!-- Ends the entire HTML document. -->
+```
